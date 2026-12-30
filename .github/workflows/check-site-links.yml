@@ -1,0 +1,12 @@
+name: Check public links
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check-site-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node check-site-links.mjs
